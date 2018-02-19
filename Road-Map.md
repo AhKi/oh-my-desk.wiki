@@ -1,0 +1,16 @@
+This is a list of things that this project has for the futer.
+
+## Technical
+- make unit test coverage over 99%.
+- try E2E test and integration test.
+- view component documentation using [storybook](https://github.com/storybooks/storybook).
+
+## Feature
+- widget title color custom. 
+- make custom Tray Menu that easy to use oh-my-desk.
+- make download web page 
+	- So that everybody that don't know `git clone` or `npm, yarn` can install oh-my-desk.
+- apply internationalization(I18N) to use serveral language.
+
+
+**RoadMap will add more.**

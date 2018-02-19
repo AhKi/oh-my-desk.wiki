@@ -1,6 +1,4 @@
-# Folder Organization
-
-this project folder structure is folling,
+this project folder structure is following,
 
 ```
 - app // every code is inner this folder

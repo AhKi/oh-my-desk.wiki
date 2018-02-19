@@ -1,5 +1,3 @@
-# Code Convention
-
 ## Js code
 This project using [eslint](https://eslint.org/).
 And following [airbnb-javascript-style-guide](https://github.com/airbnb/javascript).

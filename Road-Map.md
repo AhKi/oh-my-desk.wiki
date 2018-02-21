@@ -1,4 +1,4 @@
-This is a list of things that this project has for the futer.
+This is a list of things that this project has for the future.
 
 ## Technical
 - make unit test coverage over 99%.
@@ -7,7 +7,7 @@ This is a list of things that this project has for the futer.
 
 ## Feature
 - widget title color custom. 
-- make custom Tray Menu that easy to use oh-my-desk.
+- make custom Tray Menu that use oh-my-desk easily.
 - make download web page 
 	- So that everybody that don't know `git clone` or `npm, yarn` can install oh-my-desk.
 - apply internationalization(I18N) to use serveral language.

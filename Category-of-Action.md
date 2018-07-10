@@ -5,9 +5,9 @@
 `target` action transmit some process that are targeted
 
 ## Category List
-- [broadcast]()
-- [self]()
-- [target]()
+- [broadcast](https://github.com/AhKi/oh-my-desk/wiki/Category-of-Action#broadcast-action)
+- [self](https://github.com/AhKi/oh-my-desk/wiki/Category-of-Action#self-action)
+- [target](https://github.com/AhKi/oh-my-desk/wiki/Category-of-Action#target-action)
 
 ## Broadcast Action
 When dispatch action that is broadcast of category, action is transmitted all process. if action is dispatched in main process, other activated processes(like renderer process) also dispatch it.

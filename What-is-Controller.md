@@ -5,7 +5,7 @@ Controller is method that renderer process manipulate main process.
 
 Renderer process doesn’t generate all feature like open page, focus page etc. so renderer process need to request main process. Basically `IPC communication` is used that case. But IPC is need to two part that request part(renderer process) and receive part(main process). If make two part of IPC when need to IPC, position of code or structure will be disorder.
 
-In our project, **Dispatching Action does request part and Controller does receive part**.   
+In our project, **Dispatching [Action](https://github.com/AhKi/oh-my-desk/wiki/Category-of-Action) does request part and Controller does receive part**.   
 
 In Result, Controller has that role about part of communication with renderer process and main process.
 

@@ -1,5 +1,8 @@
 this project folder structure is following,
 
+**NOTICE!! Deprecate this document**
+**before version 1.1.0**
+
 ```
 - app // every code is inner this folder
 ㄴ __mocks__ // setting code using unit test

@@ -1,3 +1,9 @@
+**NOTICE!! Deprecate this document**
+
+**Will Update This**
+
+**before version 1.1.0**
+
 This is a list of things that this project has for the future.
 
 ## Technical

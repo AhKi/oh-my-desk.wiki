@@ -1,5 +1,5 @@
 ## Documentation
-### Project Composition
+### [Project Composition](https://github.com/AhKi/oh-my-desk/wiki/Project-Composition)
 - Action
   - [Category-of-Action](https://github.com/AhKi/oh-my-desk/wiki/Category-of-Action)
 - Store

@@ -1,8 +1,8 @@
-this project folder structure is following,
-
 **NOTICE!! Deprecate this document**
 
 **before version 1.1.0**
+
+this project folder structure is following,
 
 ```
 - app // every code is inner this folder

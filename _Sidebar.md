@@ -1,7 +1,12 @@
 ## Documentation
+### Project Composition
+- Action
+  - [Category-of-Action](https://github.com/AhKi/oh-my-desk/wiki/Category-of-Action)
+- Store
+  - [Unify of Store](https://github.com/AhKi/oh-my-desk/wiki/Unify-of-Store)
+  - [Where does store non-volatile data?](https://github.com/AhKi/oh-my-desk/wiki/Data-Flow)
+- Controller
+  - [What is Controller?](https://github.com/AhKi/oh-my-desk/wiki/What-is-Controller) 
 - [Code Convention](https://github.com/AhKi/oh-my-desk/wiki/Code-Convention)
-- [Data Flow](https://github.com/AhKi/oh-my-desk/wiki/Data-Flow)
-- [Folder Organization](https://github.com/AhKi/oh-my-desk/wiki/Folder-Organization)
-- [Road Map](https://github.com/AhKi/oh-my-desk/wiki/Road-Map)
-- [Change Log](https://github.com/AhKi/oh-my-desk/blob/master/CHANGELOG.md)
-- [Code of Conduct](https://github.com/AhKi/oh-my-desk/blob/master/CODE_OF_CONDUCT.md)
+#### [Change Log](https://github.com/AhKi/oh-my-desk/blob/master/CHANGELOG.md)
+#### [Code of Conduct](https://github.com/AhKi/oh-my-desk/blob/master/CODE_OF_CONDUCT.md)

@@ -14,5 +14,4 @@ window: C:\Users\${username}\AppData\Roaming\oh-my-desk\widgets.json
 
 MacOS: ~/Library/Application Support/oh-my-desk/widgets.json
 
-Linux: ~/.config/oh-my-desk/widgets.json
 ```

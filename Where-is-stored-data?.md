@@ -1,8 +1,5 @@
-We store information in four places.
-1. user's desktop.
-2. Main process
-3. Renderer process(setting view)
-4. Renderer process(webview)
+We store non-volatile data in user's desktop.
+It loaded when application run.
 
 ### Save/Read data from user's desktop
 widget information is Saved user's desktop.
